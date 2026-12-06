@@ -1,10 +1,32 @@
-# AlphaSight · Multi-Dimensional A-Share AI Investment Research Terminal
+<div align="center">
+
+# AlphaSight
+
+**Multi-Dimensional China A-Share AI Investment Research Terminal**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-cyan.svg)](./LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB.svg)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg)](https://fastapi.tiangolo.com/)
+[![React 19](https://img.shields.io/badge/React-19-61DAFB.svg)](https://react.dev/)
+[![ECharts](https://img.shields.io/badge/ECharts-5.6-AA344D.svg)](https://echarts.apache.org/)
 
 **English** | [简体中文](./README.zh-CN.md)
 
+</div>
+
 Enter any China A-share ticker (e.g., `600519`), stock name (e.g., `贵州茅台`), or pinyin initials (e.g., `gzmt`) to automatically run multi-source data collection, deterministic pure-Python quantitative calculations, 5-dimensional parallel AI analysis (**Flagship Products & Key Catalysts / Fundamentals / Technicals / Capital Flows / News & Sentiment**), and Chief Strategist cross-validation — producing structured panoramic research reports, interactive ECharts financial visualizations, and multi-horizon strategy recommendations.
+
+## Interface Preview
+
+<p align="center">
+  <img src="./docs/screenshots/01-decision-cockpit.png" alt="AlphaSight Decision Cockpit" width="96%" />
+  <br />
+  <sub><b>Decision Cockpit</b> — Quotes & valuation, overall score & rating, ATR-anchored support/resistance ruler, and 4-dimension capability radar</sub>
+</p>
+
+| Interactive Daily K-Line · Volume · MACD | Revenue & Profit · 20-Day Main Capital Flow · Quant Cards |
+| :---: | :---: |
+| ![Interactive K-Line Chart](./docs/screenshots/02-kline-chart.png) | ![Financials and Capital Flows](./docs/screenshots/03-finance-capital.png) |
 
 ---
 
@@ -95,6 +117,7 @@ alphaSight/
 ├── LICENSE                       # MIT License
 ├── README.md                     # English documentation (default)
 ├── README.zh-CN.md               # Simplified Chinese documentation
+├── docs/screenshots/             # Product screenshots for documentation
 ├── start.ps1                     # Windows one-click build & launch script
 ├── backend/
 │   ├── pyproject.toml            # uv dependency configuration

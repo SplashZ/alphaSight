@@ -1,10 +1,32 @@
-# AlphaSight · A 股多维度智能投研终端
+<div align="center">
+
+# AlphaSight
+
+**A 股多维度智能投研终端**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-cyan.svg)](./LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11+-3776AB.svg)](https://www.python.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg)](https://fastapi.tiangolo.com/)
+[![React 19](https://img.shields.io/badge/React-19-61DAFB.svg)](https://react.dev/)
+[![ECharts](https://img.shields.io/badge/ECharts-5.6-AA344D.svg)](https://echarts.apache.org/)
 
 [English](./README.md) | **简体中文**
 
+</div>
+
 输入任意 A 股代码（如 `600519`）、股票名称（如 `贵州茅台`）或拼音首字母（如 `gzmt`），自动完成多源数据采集、纯 Python 量化硬计算、五维 AI 并行解读（**王牌产品与关键事件 / 基本面 / 技术面 / 资金面 / 消息面**）与首席策略师交叉验证，输出结构化全景投研报告、交互式 ECharts 金融图表与分周期策略建议。
+
+## 界面预览
+
+<p align="center">
+  <img src="./docs/screenshots/01-decision-cockpit.png" alt="AlphaSight 综合决策驾驶舱" width="96%" />
+  <br />
+  <sub><b>综合决策驾驶舱</b> — 实时行情估值、综合评分评级、ATR 锚定支撑/压力/止损标尺与四维度能力雷达</sub>
+</p>
+
+| 前复权日 K 线 · 成交量 · MACD 联动 | 营收净利趋势 · 近 20 日主力资金 · 核心量化维度 |
+| :---: | :---: |
+| ![日K线与技术指标](./docs/screenshots/02-kline-chart.png) | ![财务与主力资金图表](./docs/screenshots/03-finance-capital.png) |
 
 ---
 
@@ -95,6 +117,7 @@ alphaSight/
 ├── LICENSE                       # MIT 开源协议
 ├── README.md                     # 英文说明文档（默认）
 ├── README.zh-CN.md               # 中文说明文档
+├── docs/screenshots/             # 文档展示截图
 ├── start.ps1                     # Windows 一键构建与启动脚本
 ├── backend/
 │   ├── pyproject.toml            # uv 依赖配置
